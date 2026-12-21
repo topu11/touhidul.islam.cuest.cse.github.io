@@ -132,8 +132,8 @@
             <a class="card md:col-span-2 !border-accent bg-gradient-to-b from-accent-soft to-surface" href="#project-sell-my-wedding-dress" data-project="sell-my-wedding-dress">
               <p class="mb-3 w-fit rounded-full bg-accent px-3 py-0.5 font-mono text-xs uppercase tracking-wider text-on-accent">Latest project</p>
               <h3 class="card-title">Sell My Wedding Dress</h3>
-              <p class="card-text">A custom WordPress theme rebuilding an Irish marketplace for second-hand wedding wear: paid listings with Stripe, admin review, renewals and bumps, fast search and moderated messaging.</p>
-              <ul class="card-tags"><li class="chip">WordPress</li><li class="chip">Stripe</li><li class="chip">MySQL</li><li class="chip">Tailwind CSS</li></ul>
+              <p class="card-text">An Irish marketplace for second-hand wedding wear with live buyer and seller messaging, online status, automatic notifications and editable email templates, plus Stripe payments and fast search.</p>
+              <ul class="card-tags"><li class="chip">Live messaging</li><li class="chip">Online status</li><li class="chip">Notifications</li><li class="chip">Email templates</li><li class="chip">Stripe</li></ul>
               <span class="card-more">View details <i aria-hidden="true">→</i></span>
             </a>
 
@@ -240,7 +240,7 @@
               <div class="pt-1 font-mono text-sm text-accent">May 2024 – Present</div>
               <div>
                 <h3 class="font-serif text-xl">Software Engineer <span class="mt-0.5 block font-sans text-[0.95rem] font-normal text-muted">EncoderIT Ltd, Dhaka</span></h3>
-                <p class="mt-2 text-muted">Delivered 100+ PHP and WordPress projects and code blocks, from small fixes to full plugins, themes and multi-API platforms. Work includes a paid wedding-dress marketplace, catalogue sync and AI translation for large WooCommerce stores, usage-based billing, a RAG assistant and an agent-directed multi-tenant inbox.</p>
+                <p class="mt-2 text-muted">Delivered 100+ PHP and WordPress projects and code blocks, from small fixes to full plugins, themes and multi-API platforms. Work includes a wedding-dress marketplace with live messaging and email automation, catalogue sync and AI translation for large WooCommerce stores, usage-based billing, a RAG assistant and an agent-directed multi-tenant inbox.</p>
               </div>
             </li>
             <li class="grid gap-1 border-t border-line py-6 sm:grid-cols-[11rem_1fr] sm:gap-8">
@@ -298,18 +298,24 @@
   </dialog>
 
   <template id="tpl-sell-my-wedding-dress">
-    <p class="eyebrow">Marketplace · Custom WordPress theme</p>
+    <p class="eyebrow">Marketplace · Live messaging and email automation</p>
     <h2 id="dlg-title">Sell My Wedding Dress</h2>
-    <p class="lead">A rebuild of sellmyweddingdress.ie, an Irish marketplace where sellers pay to list second-hand wedding wear and buyers contact them on the site.</p>
-    <h3>What I built</h3>
+    <p class="lead">A rebuild of sellmyweddingdress.ie, an Irish marketplace where buyers and sellers talk on the site and are told automatically when something happens.</p>
+    <h3>Messaging, notifications and email</h3>
+    <ul class="points">
+      <li>Built on-site buyer and seller messaging with AJAX sending and seller online status.</li>
+      <li>Built automatic live notifications without page reloads: pop-up alerts for members on new and approved messages, and an admin-bar bell that counts messages, listing reviews and reports.</li>
+      <li>Built an email template system with admin-editable subjects and HTML, placeholders, preview and test send, with emails sent automatically for new messages, listing approval, rejection and expiry.</li>
+      <li>Kept conversations safe with first-enquiry approval, flag words, blocking, reporting and an admin review queue.</li>
+    </ul>
+    <h3>Marketplace, payments and search</h3>
     <ul class="points">
       <li>Built most of the custom WordPress theme, styled with Tailwind CSS v4, covering each listing from paid submission and admin review to renewal, expiry and sale.</li>
       <li>Integrated Stripe Checkout and signed webhooks for listing fees, renewals, paid bumps and refunds, so card data never touches the site.</li>
       <li>Designed a flat, indexed MySQL table and file caches for fast filtering and fuzzy keyword search across more than 2,000 listings.</li>
-      <li>Built buyer and seller messaging with first-enquiry approval, flag words, blocking and reporting.</li>
-      <li>Added admin tools for email templates, scheduled expiry and reminder emails, data retention and legacy data clean-up.</li>
+      <li>Added admin tools for data retention and legacy data clean-up.</li>
     </ul>
-    <ul class="tags"><li>WordPress</li><li>PHP</li><li>MySQL</li><li>Stripe</li><li>Tailwind CSS</li><li>AJAX</li></ul>
+    <ul class="tags"><li>WordPress</li><li>PHP</li><li>MySQL</li><li>AJAX</li><li>Stripe</li><li>Tailwind CSS</li></ul>
   </template>
 
   <template id="tpl-music-in-africa">
